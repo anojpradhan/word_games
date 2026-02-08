@@ -80,7 +80,7 @@ const Games = () => {
     });
   };
 
-  // check word 
+  // check word
   const evaluateGuess = (guess: string[]) => {
     const result: LetterState[] = Array(length).fill("absent");
     const wordArr = targetWord.split("");

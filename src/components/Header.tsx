@@ -6,7 +6,7 @@ const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [gamesOpen, setGamesOpen] = useState(false);
 
-  const games = ["Action", "Puzzle", "Racing", "Multiplayer"];
+  const games = ["HangMan", "Wordly", "WordGuess", "Jumbled_World"];
   return (
     <header className="w-full border-b bg-black sticky top-0 z-10 text-white px-4">
       <div className="flex items-center justify-between max-w-7xl mx-auto py-8">

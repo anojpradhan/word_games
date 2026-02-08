@@ -5,7 +5,7 @@ import Header from "../components/Header";
 const MainLayout = () => {
   return (
     <div className="min-h-screen flex flex-col bg-black text-white">
-      <Header/>
+      <Header />
 
       {/* Page content */}
       <main className="flex-1 w-full">
